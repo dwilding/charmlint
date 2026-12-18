@@ -59,7 +59,7 @@ html_context = {
     "discourse": "https://discourse.charmhub.io",
     "mattermost": "",
     "matrix": "https://matrix.to/#/#charmhub-charmdev:ubuntu.com",
-    "github_url": "https://github.com/canonical/charmlint",
+    "github_url": "https://github.com/dwilding/charmlint",
     "repo_branch": "main",
     # Feedback and edit/view links require a valid `github_url`.
     "feedback": True,
