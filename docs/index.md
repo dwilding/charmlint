@@ -61,9 +61,10 @@ This documentation uses the [Diátaxis documentation structure](https://diataxis
 
 charmlint is a member of the Ubuntu family. It's an open source project ([Apache license](https://www.apache.org/licenses/LICENSE-2.0)) that warmly welcomes community contributions, suggestions, fixes and constructive feedback.
 
-- [Report a bug](https://github.com/canonical/charmlint/issues)
+- [Report a bug](https://github.com/canonical/charmlint/issuesissues)
 - [Contribute](https://github.com/canonical/charmlint/blob/main/CONTRIBUTING.md)
 - [Code of conduct](https://ubuntu.com/community/ethos/code-of-conduct)
+- [Bad link](https://foo.bar/borken)
 
 For support, join [Charm Development](https://matrix.to/#/#charmhub-charmdev:ubuntu.com) on Matrix. You'll be able to chat with the maintainers of charmlint (the Canonical Charm Tech team) and a friendly community of charm developers!
 
