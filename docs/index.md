@@ -64,7 +64,8 @@ charmlint is a member of the Ubuntu family. It's an open source project ([Apache
 - [Report a bug](https://github.com/canonical/charmlint/issues)
 - [Contribute](https://github.com/canonical/charmlint/blob/main/CONTRIBUTING.md)
 - [Code of conduct](https://ubuntu.com/community/ethos/code-of-conduct)
+- [Charm Tech repository](https://github.com/canonical/charm-tech)
 
 For support, join [Charm Development](https://matrix.to/#/#charmhub-charmdev:ubuntu.com) on Matrix. You'll be able to chat with the maintainers of charmlint (the Canonical Charm Tech team) and a friendly community of charm developers!
 
-To follow along with updates and tips about charm development, join our [Discourse forum](https://discourse.charmhub.io/).
+To follow along with updates and tips about charm development, join our [Discourse forum](https://discourse.charmhub.io/c/framework/42).
